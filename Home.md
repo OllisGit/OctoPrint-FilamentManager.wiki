@@ -1,10 +1,10 @@
 # FAQ
 
-[Odometer feature doesn't work when printing from SD](https://github.com/malnvenshorn/OctoPrint-FilamentManager#odometer-feature-doesnt-work-when-printing-from-sd)<br>
-[My profiles/spools will not be loaded](https://github.com/malnvenshorn/OctoPrint-FilamentManager#my-profilesspools-will-not-be-loaded)<br>
-[Is it possible to change the location of the plugin in the sidebar?](https://github.com/malnvenshorn/OctoPrint-FilamentManager#is-it-possible-to-change-the-location-of-the-plugin-in-the-sidebar)<br>
-[How do I install the latest development version?](https://github.com/malnvenshorn/OctoPrint-FilamentManager#how-do-i-install-the-latest-development-version)<br>
-[How do I enable debug logging?](https://github.com/malnvenshorn/OctoPrint-FilamentManager#how-do-i-enable-debug-logging)
+[Odometer feature doesn't work when printing from SD](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#odometer-feature-doesnt-work-when-printing-from-sd)<br>
+[My profiles/spools will not be loaded](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#my-profilesspools-will-not-be-loaded)<br>
+[Is it possible to change the location of the plugin in the sidebar?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#is-it-possible-to-change-the-location-of-the-plugin-in-the-sidebar)<br>
+[How do I install the latest development version?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-install-the-latest-development-version)<br>
+[How do I enable debug logging?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-enable-debug-logging)
 
 ##
 
