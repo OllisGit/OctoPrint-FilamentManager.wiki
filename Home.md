@@ -6,7 +6,7 @@
 [How do I install the latest development version?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-install-the-latest-development-version)<br>
 [How do I enable debug logging?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-enable-debug-logging)
 
-##
+---
 
 #### Odometer feature doesn't work when printing from SD
 
