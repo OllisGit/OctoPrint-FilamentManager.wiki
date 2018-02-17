@@ -2,7 +2,7 @@
 
 ### Installation
 
-Install the `postgressql` package:
+Install the `postgresql` package:
 ```
 $ sudo pacman -Sy postgresql
 ```
