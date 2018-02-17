@@ -49,7 +49,7 @@ In the `/var/lib/postgres/data/postgresql.conf` change the `listen_addresses` to
 listen_addresses = '*'
 ```
 
-Then append to following line to the `/var/lib/postgres/data/pg_hba.conf`
+Then append the following line to `/var/lib/postgres/data/pg_hba.conf`
 ```
 host octoprint_filamentmanager octoprint 192.168.178.1/24 md5
 ```
