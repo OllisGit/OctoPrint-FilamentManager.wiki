@@ -44,12 +44,12 @@ Create database `octoprint_filamentmanager`:
 ### Configure PostgreSQL for local network
 Per default PostgreSQL only accepts connections from `localhost`. To make the database server available in your network you have to modify two config files.
 
-In the `/var/lib/postgresql/data/postgresql.conf` change the `listen_addresses` to
+In the `/var/lib/postgres/data/postgresql.conf` change the `listen_addresses` to
 ```
 listen_addresses = '*'
 ```
 
-Then append to following line to the `/var/lib/postgresql/data/pg_hba.conf`
+Then append to following line to the `/var/lib/postgres/data/pg_hba.conf`
 ```
 host octoprint_filamentmanager octoprint 192.168.178.1/24 md5
 ```
