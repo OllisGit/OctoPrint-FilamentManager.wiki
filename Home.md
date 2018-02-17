@@ -1,12 +1,12 @@
 # FAQ
 
-[Will be the used filament also subtracted for canceled and failed prints?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#will-be-the-used-filament-also-subtracted-for-canceled-and-failed-prints)<br>
-[The used filament won't be subtracted when printing from SD](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#the-used-filament-wont-be-subtracted-when-printing-from-sd)<br>
-[Are multi-color prints supported?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#are-multi-color-prints-supported)<br>
-[My profiles/spools will not be loaded](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#my-profilesspools-will-not-be-loaded)<br>
-[Is it possible to change the location of the plugin in the sidebar?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#is-it-possible-to-change-the-location-of-the-plugin-in-the-sidebar)<br>
-[How do I install the latest development version?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-install-the-latest-development-version)<br>
-[How do I enable debug logging?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-enable-debug-logging)
+* [Will be the used filament also subtracted for canceled and failed prints?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#will-be-the-used-filament-also-subtracted-for-canceled-and-failed-prints)
+* [The used filament won't be subtracted when printing from SD](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#the-used-filament-wont-be-subtracted-when-printing-from-sd)
+* [Are multi-color prints supported?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#are-multi-color-prints-supported)
+* [My profiles/spools will not be loaded](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#my-profilesspools-will-not-be-loaded)
+* [Is it possible to change the location of the plugin in the sidebar?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#is-it-possible-to-change-the-location-of-the-plugin-in-the-sidebar)
+* [How do I install the latest development version?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-install-the-latest-development-version)
+* [How do I enable debug logging?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-enable-debug-logging)
 
 ---
 
@@ -20,11 +20,11 @@ Due to how this feature works it is not possible to count the used filament in t
 
 #### Are multi-color prints supported?
 
-Yes. The filament manager supports multiple hotends and the manual change of the filament during the print. In the latter case you can either pause your print manually or by inserting the `M0` command in your gcode file. The `M600` is not supported at the moment.
+Yes. The filament manager supports multiple hotends and the manual change of the filament during the print. In the latter case you can either pause your print manually or by inserting the `M0` command in your gcode file. The `M600` command is not supported at the moment.
 
 #### My profiles/spools will not be loaded
 
-This can happen after updating the filament manager and the browser still uses the files from the cache. If you encounter this issue try to clear your browser cache and reload the page.
+This can happen after updating the filament manager if the browser still uses the files from the cache. If you encounter this issue try to clear your browser cache and reload the page.
 
 #### Is it possible to change the location of the plugin in the sidebar?
 
