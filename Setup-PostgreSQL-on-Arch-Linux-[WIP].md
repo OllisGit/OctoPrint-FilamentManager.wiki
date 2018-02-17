@@ -59,5 +59,6 @@ The final step is to tell PostgreSQL to reread its configuration files:
 $ sudo systemctl reload postgresql.service
 ```
 
-Configure FilamentManager
--------------------------
+## Configure FilamentManager
+
+TODO
