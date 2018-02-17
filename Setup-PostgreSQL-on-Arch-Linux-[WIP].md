@@ -53,6 +53,7 @@ Then append the following line to `/var/lib/postgres/data/pg_hba.conf`
 ```
 host octoprint_filamentmanager octoprint 192.168.178.1/24 md5
 ```
+Adapt the IP address to your network.
 
 The final step is to tell PostgreSQL to reread its configuration files:
 ```
