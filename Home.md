@@ -1,8 +1,8 @@
 # FAQ
 
-* [Will be the used filament also subtracted for canceled and failed prints?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#will-be-the-used-filament-also-subtracted-for-canceled-and-failed-prints)
-* [The used filament won't be subtracted when printing from SD](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#the-used-filament-wont-be-subtracted-when-printing-from-sd)
-* [Are multi-color prints supported?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Home/_edit#are-multi-color-prints-supported)
+* [Will be the used filament also subtracted for canceled and failed prints?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#will-be-the-used-filament-also-subtracted-for-canceled-and-failed-prints)
+* [The used filament won't be subtracted when printing from SD](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#the-used-filament-wont-be-subtracted-when-printing-from-sd)
+* [Are multi-color prints supported?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#are-multi-color-prints-supported)
 * [My profiles/spools will not be loaded](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#my-profilesspools-will-not-be-loaded)
 * [Is it possible to change the location of the plugin in the sidebar?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#is-it-possible-to-change-the-location-of-the-plugin-in-the-sidebar)
 * [How do I install the latest development version?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-install-the-latest-development-version)
