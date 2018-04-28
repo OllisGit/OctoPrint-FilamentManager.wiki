@@ -64,7 +64,7 @@ $ sudo systemctl reload postgresql.service
 
 ### Install dependencies
 
-In order to use PostgreSQL with the FilamentManager you need to manually install the `psycopg2` package as an additional dependency to your virtualenv. If you followed the guide from the [OctoPrint wiki](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-ArchLinux#the-virtualenv-way) your virtualenv is located under `~/OctoPrint/venv`, otherwise adjust the path.
+In order to use PostgreSQL with the FilamentManager you need to manually install the `psycopg2` package as an additional dependency to your virtualenv. If you followed the guide from the [OctoPrint wiki](https://github.com/foosel/OctoPrint/wiki/Setup-on-a-Raspberry-Pi-running-ArchLinux#manual-installation) your virtualenv is located under `~/OctoPrint/venv`, otherwise adjust the path.
 
 ```
 $ ~/OctoPrint/venv/bin/pip install psycopg2
