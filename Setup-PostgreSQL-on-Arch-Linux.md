@@ -55,9 +55,9 @@ host octoprint_filamentmanager octoprint 192.168.178.0/24 md5
 ```
 Adapt the IP address to your network, e.g. if your server has the IP `192.168.0.25` use `192.168.0.0/24` instead. This allows all clients in your network to access the database.
 
-The final step is to tell PostgreSQL to reread its configuration files:
+The final step is to restart the PostgreSQL service:
 ```
-$ sudo systemctl reload postgresql.service
+$ sudo systemctl restart postgresql.service
 ```
 
 ## Configure FilamentManager
