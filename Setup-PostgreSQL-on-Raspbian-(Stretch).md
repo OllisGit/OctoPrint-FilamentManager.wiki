@@ -52,3 +52,9 @@ $ sudo systemctl restart postgresql.service
 ## Configure FilamentManager
 
 Follow the instructions from the Arch Linux [setup guide](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki/Setup-PostgreSQL-on-Arch-Linux#configure-filamentmanager).
+
+If you encounter issues during the installation of the `psycopg2` package make sure you have all required dependencies installed.
+
+```
+$ sudo apt install python-dev libpq-dev
+```
