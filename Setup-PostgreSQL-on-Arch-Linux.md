@@ -44,7 +44,7 @@ Create database `octoprint_filamentmanager`:
 ### Configure PostgreSQL for local network
 Per default PostgreSQL only accepts connections from `localhost`. To make the database server available in your network you have to modify two config files.
 
-In the `/var/lib/postgres/data/postgresql.conf` change the `listen_addresses` to
+In the `/var/lib/postgres/data/postgresql.conf` change the line with `listen_addresses` to
 ```
 listen_addresses = '*'
 ```
