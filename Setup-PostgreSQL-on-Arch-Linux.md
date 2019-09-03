@@ -4,7 +4,7 @@
 
 Install the `postgresql` package:
 ```
-$ sudo pacman -Sy postgresql
+$ sudo pacman -S postgresql
 ```
 
 Create a new database cluster:
@@ -73,7 +73,7 @@ $ ~/OctoPrint/venv/bin/pip install psycopg2
 If you ran into issues ensure `postgresql-libs` is installed.
 
 ```
-$ sudo pacman -Sy postgresql-libs
+$ sudo pacman -S postgresql-libs
 ```
 
 ### Plugin settings
