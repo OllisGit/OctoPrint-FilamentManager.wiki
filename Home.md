@@ -1,12 +1,13 @@
 # FAQ
 
-* [Will be the used filament also subtracted for canceled and failed prints?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#will-be-the-used-filament-also-subtracted-for-canceled-and-failed-prints)
-* [The used filament won't be subtracted when printing from SD](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#the-used-filament-wont-be-subtracted-when-printing-from-sd)
-* [Are multi-color prints supported?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#are-multi-color-prints-supported)
-* [My profiles/spools will not be loaded](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#my-profilesspools-will-not-be-loaded)
-* [Is it possible to change the location of the plugin in the sidebar?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#is-it-possible-to-change-the-location-of-the-plugin-in-the-sidebar)
-* [How do I install the latest development version?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-install-the-latest-development-version)
-* [How do I enable debug logging?](https://github.com/malnvenshorn/OctoPrint-FilamentManager/wiki#how-do-i-enable-debug-logging)
+* [Will be the used filament also subtracted for canceled and failed prints?](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#will-be-the-used-filament-also-subtracted-for-canceled-and-failed-prints)
+* [The used filament won't be subtracted when printing from SD](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#the-used-filament-wont-be-subtracted-when-printing-from-sd)
+* [Are multi-color prints supported?](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#are-multi-color-prints-supported)
+* [My profiles/spools will not be loaded](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#my-profilesspools-will-not-be-loaded)
+* [Is it possible to change the location of the plugin in the sidebar?](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#is-it-possible-to-change-the-location-of-the-plugin-in-the-sidebar)
+* [How do I install the latest version?](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#how-do-i-install-the-latest-development-version)
+* [How do I enable debug logging?](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#how-do-i-enable-debug-logging)
+* [Where can I find the printing material density?](https://github.com/OllisGit/OctoPrint-FilamentManager/wiki#printing-material-density)
 
 ---
 
@@ -40,11 +41,11 @@ appearance:
       - plugin_filamentmanager
 ```
 
-#### How do I install the latest development version?
+#### How do I install the latest version?
 
 You can install it using the folowing link 
 
-`https://github.com/malnvenshorn/OctoPrint-FilamentManager/archive/develop.zip`
+`https://github.com/OllisGit/OctoPrint-FilamentManager/releases/latest/download/master.zip`
 
 #### How do I enable debug logging?
 
@@ -55,3 +56,8 @@ loggers:
   octoprint.plugins.filamentmanager:
     level: DEBUG
 ```
+
+#### Printing Material Density
+
+Look here: https://bitfab.io/blog/3d-printing-materials-densities/
+![image](https://user-images.githubusercontent.com/37801691/98483747-38ed6a00-220b-11eb-9273-0c3bdd6c1895.png)
